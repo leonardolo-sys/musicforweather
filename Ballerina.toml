@@ -1,0 +1,9 @@
+[package]
+org = "leonardolo"
+name = "musicforweather"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "MusicForWeather"
+
+[build-options]
+sticky = true
